@@ -1,0 +1,13 @@
+url: "https://heycuauh.com/"
+name: "Always Almost Done"
+description: "A digital garden with a little art, a little code, things I discover, and a lot in progress."
+owner: "@heycuauh.com"
+owner_type: "Bluesky"
+color: "#ac8cff"
+website_categories:
+    - "art"
+    - "blog"
+    - "foss"
+    - "indieweb"
+    - "fun_web_projects"
+ringlets:
