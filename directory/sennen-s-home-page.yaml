@@ -1,0 +1,11 @@
+url: "https://sennenac.com/"
+name: "Sennen’s Home Page"
+description: "A personal site and CV that got stuck in 1999. Comes with a guestbook, a pet GIF fish and an unnecessarily enthusiastic party button."
+owner: "Sennen"
+owner_type: ""
+color: "#888888"
+website_categories:
+  - "personal"
+  - "fun_web_projects"
+ringlets:
+
