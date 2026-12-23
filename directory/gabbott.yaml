@@ -1,0 +1,11 @@
+url: "https://gabbott.blog"
+name: "George's Blog"
+description: "A personal website where I write whatever I feel like writing."
+owner: "george@gabbott.dev"
+owner_type: "email"
+color: "#FF7431"
+website_categories:
+  - "personal"
+  - "blog"
+  - "writing"
+ringlets:
