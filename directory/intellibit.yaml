@@ -1,0 +1,13 @@
+url: "https://www.intellibit.com/"
+name: "Intellibit"
+description: "Roman’s independent, noncommercial collection of free browser games, art, mathematics, science, cultural education, and quirky discoveries. A retirement hobby from a former aerospace engineer and longtime personal-web creator, building new projects with AI assistance."
+owner: "Roman Muszynski"
+owner_type: ""
+color: "#888888"
+website_categories:
+  - "personal"
+  - "fun_web_projects"
+  - "art"
+  - "technology"
+  - "music"
+ringlets: []
